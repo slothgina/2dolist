@@ -1,0 +1,15 @@
+C:\Users\ginag\2dolist\2dolist\TestProject\bin\Debug\net10.0\TestProject.exe
+C:\Users\ginag\2dolist\2dolist\TestProject\bin\Debug\net10.0\TestProject.deps.json
+C:\Users\ginag\2dolist\2dolist\TestProject\bin\Debug\net10.0\TestProject.runtimeconfig.json
+C:\Users\ginag\2dolist\2dolist\TestProject\bin\Debug\net10.0\TestProject.dll
+C:\Users\ginag\2dolist\2dolist\TestProject\bin\Debug\net10.0\TestProject.pdb
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfo.cs
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.sourcelink.json
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.dll
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\refint\TestProject.dll
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.pdb
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
+C:\Users\ginag\2dolist\2dolist\TestProject\obj\Debug\net10.0\ref\TestProject.dll
